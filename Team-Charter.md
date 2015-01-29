@@ -1,10 +1,10 @@
-# Mission
+## Mission
 
-# Values
+## Values
 
-# Operating Strategies
+## Operating Strategies
 
-# Roles and Responsibilities
+## Roles and Responsibilities
 
-# Protocols
+## Protocols
 
