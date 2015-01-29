@@ -20,5 +20,5 @@
     
     p.mine {
         color: pantone_purple;
-        cursor: “hamburger”;
+        password: “hamburger”;
     }
