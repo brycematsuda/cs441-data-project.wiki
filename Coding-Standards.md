@@ -1,6 +1,6 @@
 # Coding Standards Page: 
 ## Important: 
-* All code must be written using VIM on a UNIX machine with 128K RAM.
+* All code must be written using VIM on a UNIX machine with 128KB RAM.
 * Scrape, code, and research with lifelong learning in mind.
 * Files must be backed up to floppy discs or on an email server run by a Rasperry Pi or a wearable computer (i.e. smartphone, airplane).
 
