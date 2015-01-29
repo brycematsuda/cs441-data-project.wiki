@@ -3,7 +3,7 @@ Bringing simple, elegant, and functional visualization to datasets.
 
 ## Values
 
-- We value each teammate’s coding styles and have created an expandable set of standards for coding techniques that all members of the team have agreed upon.
+- We value each teammate’s coding styles and have created an expandable set of [standards for coding techniques](https://github.com/brycematsuda/cs441-data-project/wiki/Coding-Standards) that all members of the team have agreed upon.
 - We value code that is easy to read and understand.
 - We value quality data.
 - We value a responsive interface that is easy to maneuver.
@@ -20,9 +20,9 @@ Bringing simple, elegant, and functional visualization to datasets.
 ## Roles and Responsibilities
 Disclaimer: These roles are subject to change as the project progresses.
 
-- Data Retrieval and Harvesting - Caleb Piekstra
-- Version Control Master - Bryce Matsuda 
-- Design Manager - Max Robinson
+- Data Retrieval and Cleaner - Caleb Piekstra - responsible for developing method for retrieving data set and cleaning it for front-end display.
+- Version Control Master - Bryce Matsuda - responsible for managing the repository and pull requests. Makes sure current master branch is ready for grading by Dr. Crenshaw.
+- Design Manager - Max Robinson - responsible for designing the front-end where the data will be displayed.
 
 ## Protocols
 (credit to Dr. Crenshaw at the University of Portland for this Protocol)
@@ -33,5 +33,4 @@ Before pushing data to the remote git repository's master branch, a team member 
 2. Push the feature branch to the remote repository.
 3. Ask another team member to pull the feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
 4. Locally, merge the feature branch with the master branch. Run all test suites.
-5. With consent and oversight from the Version Control Monitor, push the merged master branch.
-
+5. With consent and oversight from the Version Control Master, push the merged master branch.
