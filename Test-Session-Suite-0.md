@@ -14,7 +14,7 @@
 
 **Name**: "Can you get it?"
 
-**Purpose**: 
+**Purpose**: When Successful, this test demonstrates that the user can make a query to the data base and receive data back in JSON form.
 
 **Precondition**: The computer is turned on and has an active connection to a network and internet access. The Google Chrome Browser is installed on the computer. The Google Chrome Browser also has the "JSON Formatter" extension installed.
 
