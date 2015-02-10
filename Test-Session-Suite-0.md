@@ -8,7 +8,7 @@
 2. Click add in the pop up window. 
 
 ### Tests ###
-**Test Case Number**: O1-0-01
+**Test Case Number**: O1-0-00
 
 **Author**: Max Robinson
 
@@ -30,13 +30,13 @@
 
 ***
 
-**Test Case Number**: O1-0-02
+**Test Case Number**: O1-0-01
 
 **Author**: Caleb Piekstra 
 
 **Name**: "The Refinery"
 
-**Purpose**: 
+**Purpose**: When successful, this test demonstrates that the user can view the refined, nicer version than the JSON with a listing of games including their platforms and release dates.
 
 **Precondition**: The computer is turned on and has an active connection to a network with internet access. A modern web browser (i.e. Google Chrome) is installed on the computer.
 
@@ -53,7 +53,7 @@ The browser should display:
 ***
 
 
-**Test Case Number**: O1-0-03
+**Test Case Number**: O1-0-02
 
 **Author**: Bryce Matsuda
 
