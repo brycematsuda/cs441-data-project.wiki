@@ -3,6 +3,7 @@
 **Team Members**: Bryce Matsuda, Caleb Piekstra, Max Robinson
 
 ### Setup Information ###
+
 1. Go to https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en-US and  click the free button in the upper right hand corner 
 2. Click add in the pop up window. 
 
@@ -18,6 +19,7 @@
 **Precondition**: The computer is turned on and has an active connection to a network and internet access. The Google Chrome Browser is installed on the computer. The Google Chrome Browser also has the "JSON Formatter" extension installed.
 
 **Steps**: 
+
 1. Open the Google Chrome Browser. 
 2. From the browser, visit: http://www.giantbomb.com/api/games/?api_key=6e7f0d15a9a9c8651b66bed32ce079b47985a5c4&format=json&offset=0&field_list=name,original_release_date,platforms&sort=name:asc. The browser should display: 
 
@@ -39,6 +41,7 @@
 **Precondition**: The computer is turned on and has an active connection to a network with internet access. A modern web browser (i.e. Google Chrome) is installed on the computer.
 
 **Steps**:
+
 1. Open your web browser of choice.
 2. In the browser URL search bar, enter: http://embed.plnkr.co/VsJRHaVcRKkWM6qJS2Wb/preview
 The browser should display:
