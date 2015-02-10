@@ -26,6 +26,8 @@
 
 **Postcondition**: The browser displays a page with a server response in JSON. There should be 100 results showing each in the format in the image shown above. Affirm that they are in alphabetical order. 
 
+***
+
 **Test Case Number**: O1-0-02
 
 **Author**: 
@@ -37,6 +39,10 @@
 **Precondition**:
 
 **Steps**:
+
+
+***
+
 
 **Test Case Number**: O1-0-03
 
