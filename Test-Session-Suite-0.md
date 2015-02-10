@@ -37,12 +37,19 @@
 
 **Test Case Number**: O1-0-03
 
-**Author**: 
+**Author**: Bryce Matsuda
 
-**Name**: "Can you get it?"
+**Name**: "Fusion Tables...HA!"
 
-**Purpose**: 
+**Purpose**: When successful, this test demonstrates that the user can reach the public data repository necessary for the visualization.
 
-**Precondition**:
+**Precondition**: The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. 
 
 **Steps**:
+
+1. Open the Google Chrome Browser.
+2. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1q6SRGXwfupW6mQsdkqzMLfCHgCowLJoMtpMkWhB4#rows:id=1. The browser should display: 
+
+![Fusion Tables](http://i.imgur.com/ZFKvf3h.png)
+
+**Postcondition**: The browser displays the Google Fusion Table storing the sample data used for the product. Affirm that there are three columns of 11 rows of data. The first row is Billiard Japonais, 1750-01-01,Pinball. The last row is Galaxian,1979-10-31,"Apple II, Atari ST, Commodore 64, MSX, ZX Spectrum, Nintendo Entertainment System, Atari 8-bit, VIC-20, Atari 2600, ColecoVision, Atari 5200, Arcade, Wii Shop, Famicom Disk System, PC, NEC PC-8801, FM-7, NEC PC-6001, Epoch Cassette Vision"
