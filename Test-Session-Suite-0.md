@@ -32,7 +32,7 @@
 
 **Author**: Caleb Piekstra 
 
-**Name**: " Google (Not Metroid) Fusion - Data Beautification"
+**Name**: "The Refinery"
 
 **Purpose**: 
 
@@ -54,7 +54,7 @@ The browser should display:
 
 **Author**: Bryce Matsuda
 
-**Name**: "Fusion Tables...HA!"
+**Name**: "Google (Not Metroid) Fusion"
 
 **Purpose**: When successful, this test demonstrates that the user can reach the public data repository necessary for the visualization.
 
