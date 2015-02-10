@@ -30,15 +30,21 @@
 
 **Test Case Number**: O1-0-02
 
-**Author**: 
+**Author**: Caleb Piekstra 
 
-**Name**: "Can you get it?"
+**Name**: " Google (Not Metroid) Fusion - Data Beautification"
 
 **Purpose**: 
 
-**Precondition**:
+**Precondition**: The computer is turned on and has an active connection to a network with internet access. A modern web browser (i.e. Google Chrome) is installed on the computer.
 
 **Steps**:
+1. Open your web browser of choice.
+2. In the browser URL search bar, enter: http://embed.plnkr.co/VsJRHaVcRKkWM6qJS2Wb/preview
+The browser should display:
+![](http://i.imgur.com/Vkd8l8W.png)
+
+**Postcondition**: The browser displays a page with a numbered list of games from a server response.  Each number shows a game's name, release date, and platforms. There should be 100 results showing each in the format in the image shown above. Affirm that they are in alphabetical order. 
 
 
 ***
