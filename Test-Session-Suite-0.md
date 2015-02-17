@@ -44,7 +44,7 @@
 
 1. Open your web browser of choice.
 2. In the browser URL search bar, enter: http://embed.plnkr.co/VsJRHaVcRKkWM6qJS2Wb/preview
-The browser should display:
+The browser should (this could take a little while to populate) display:
 ![](http://i.imgur.com/Vkd8l8W.png)
 
 **Postcondition**: The browser displays a page with a numbered list of games from a server response.  Each number shows a game's name, release date, and platforms. There should be 100 results showing each in the format in the image shown above. Affirm that they are in alphabetical order. 
