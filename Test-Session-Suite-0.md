@@ -66,8 +66,8 @@ The browser should display:
 **Steps**:
 
 1. Open the Google Chrome Browser.
-2. From the browser, visit: https://www.google.com/fusiontables/DataSource?docid=1q6SRGXwfupW6mQsdkqzMLfCHgCowLJoMtpMkWhB4#rows:id=1. The browser should display: 
+2. From the browser, visit: https://www.google.com/fusiontables/data?docid=18_Sk81gSN7cDVIFklkGuwiJpJXYAel0o8OQFOxZq#rows:id=1. The browser should display: 
 
-![Fusion Tables](http://i.imgur.com/ZFKvf3h.png)
+![Fusion Tables](http://i.imgur.com/tdPoZfk.png)
 
-**Postcondition**: The browser displays the Google Fusion Table storing the sample data used for the product. Affirm that there are three columns of 11 rows of data. The first row is Billiard Japonais, 1750-01-01,Pinball. The last row is Galaxian,1979-10-31,"Apple II, Atari ST, Commodore 64, MSX, ZX Spectrum, Nintendo Entertainment System, Atari 8-bit, VIC-20, Atari 2600, ColecoVision, Atari 5200, Arcade, Wii Shop, Famicom Disk System, PC, NEC PC-8801, FM-7, NEC PC-6001, Epoch Cassette Vision"
+**Postcondition**: The browser displays the Google Fusion Table storing the sample data used for the product. Affirm that there are 13 columns of 100 rows of data. The first row is "!Sqrsxz!, 1996-12-31 00:00:00, PC". The last row is "101-in-1 Sports Party Megamix, 2011-01-11 00:00:00, Wii".
