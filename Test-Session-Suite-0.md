@@ -66,7 +66,9 @@ The browser should display:
 **Steps**:
 
 1. Open the Google Chrome Browser.
-2. From the browser, visit: https://www.google.com/fusiontables/data?docid=18_Sk81gSN7cDVIFklkGuwiJpJXYAel0o8OQFOxZq#rows:id=1. The browser should display: 
+2. In the browser, be sure you are logged out of all Gmail accounts that are not your University of Portland email account (i.e. myname15@up.edu).
+3. If you are not already logged in to your University of Portland email account, sign in at https://pilots.up.edu/
+4. From the browser, visit: https://www.google.com/fusiontables/data?docid=18_Sk81gSN7cDVIFklkGuwiJpJXYAel0o8OQFOxZq#rows:id=1. The browser should display: 
 
 ![Fusion Tables](http://i.imgur.com/tdPoZfk.png)
 
