@@ -20,7 +20,7 @@
 **Steps**: 
 
 1. Open your browser of choice.
-2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display: 
+2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display something similar to: 
 
 ![](http://i.imgur.com/2JOCZu8.png)
 
