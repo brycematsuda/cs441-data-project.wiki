@@ -13,13 +13,13 @@
 
 **Name**: "Is There a Graph?"
 
-**Purpose**: 
+**Purpose**: When successful, this test demonstrates that the user can see a generated graph of quantity released across time.
 
-**Precondition**: 
+**Precondition**: The computer is turned on and has an active connection to a network with access to the internet.  A web browser is installed on the computer.
 
 **Steps**: 
 
-1. 
+1. Open your browser of choice.
+2. from the browser, visit <insert plnkr url here>. The browser should display: <display imgur img here>
 
-
-**Postcondition**:  I lied, there is no cake.
+**Postcondition**: The browser displays a page containing a graph of quantity released across time. There should be data represented in the graph. Also, I lied, there is no cake.
