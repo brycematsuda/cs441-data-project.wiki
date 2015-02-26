@@ -20,6 +20,8 @@
 **Steps**: 
 
 1. Open your browser of choice.
-2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display: ![](http://i.imgur.com/2JOCZu8.png)
+2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display: 
+
+![](http://i.imgur.com/2JOCZu8.png)
 
 **Postcondition**: The browser displays a page containing a graph of quantity released across time. There should be data represented in the graph. Also, I lied, there is no cake.
