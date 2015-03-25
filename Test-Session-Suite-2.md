@@ -24,4 +24,4 @@
 
 ![]()
 
-**Postcondition**: The browser displays a page containing a single graph containing at least two unique areas of number of releases across time. There should be data for at least two unique platforms represented in the graph. The areas on the graph should have some level of transparency, allowing for other areas to be seen through them. There should also be user interface elements shown. The UI should not affect the data represented in the graph.
+**Postcondition**: The browser displays a page containing a single graph containing at least two unique areas of number of releases across time. These areas shown in the graph should represent unique platforms as indicated in the graph's legend. The areas on the graph should have some level of transparency, allowing for other areas to be seen through them somewhat. There should also be user interface elements shown. The UI should not affect the data represented in the graph.
