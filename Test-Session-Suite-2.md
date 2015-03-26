@@ -22,6 +22,6 @@
 1. Open your browser of choice.
 2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display something similar to the following image. (Colors are assigned randomly so a platform may not appear with the same color as in the picture.) 
 
-[Imgur](http://i.imgur.com/ZvyLkt3.png)
+![](http://i.imgur.com/ZvyLkt3.png)
 
 **Postcondition**: The browser displays a page containing a single graph containing at least two unique areas of number of releases across time. These areas shown in the graph should represent unique platforms as indicated in the graph's legend. The areas on the graph should have some level of transparency, allowing for other areas to be seen through them somewhat. There should also be user interface elements shown. The UI should not affect the data represented in the graph.
