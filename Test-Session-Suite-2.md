@@ -20,7 +20,7 @@
 **Steps**: 
 
 1. Open your browser of choice.
-2. from the browser, visit http://embed.plnkr.co/KsYOhdXC6l7A2ppV6gSi/preview. The browser should display something similar to the following image. (Colors are assigned randomly so a platform may not appear with the same color as in the picture.) 
+2. from the browser, visit http://embed.plnkr.co/ahNuNuqpUdfflrSHQPO8/preview. The browser should display something similar to the following image. (Colors are assigned randomly so a platform may not appear with the same color as in the picture.) 
 
 ![](http://i.imgur.com/ZvyLkt3.png)
 
