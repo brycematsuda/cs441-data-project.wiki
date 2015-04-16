@@ -11,7 +11,7 @@
 
 **Authors**: Bryce Matsuda, Caleb Piekstra, Max Robinson
 
-**Name**: "The buttons do things!"
+**Name**: "The interface does things to the graph!"
 
 **Purpose**: When successful, this test demonstrates that the user can see a generated graph of multiple release counts across time for all supported platforms. Supported platforms have a check-box next to them. The test also demonstrates that the user can see the user interface and use it to change what data is displayed on the graph.
 
